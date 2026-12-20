@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["ADA", "GBG", "ADA"],
+  "key": {
+    "A": { "item": "minecraft:amethyst_shard" },
+    "D": { "item": "minecraft:diamond" },
+    "G": { "item": "minecraft:golden_apple" },
+    "B": { "item": "minecraft:glass_bottle" }
+  },
+  "result": { "item": "superhero:superserum", "count": 1 }
+}
